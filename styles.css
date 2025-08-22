@@ -1,0 +1,98 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Montserrat:wght@500;700&display=swap");
+
+body {
+  background-color: #f3eae3;
+  font-family: "Montserrat", sans-serif;
+}
+main {
+  background-color: white;
+  width: 700px;
+  line-height: 0;
+  border-radius: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+img {
+  display: inline-block;
+  height: 100%;
+  width: 50%;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+article {
+  display: inline-block;
+  width: 39%;
+  vertical-align: top;
+  line-height: 1;
+  padding: 35px;
+}
+/* RIGHT SIDE - START*/
+.tag {
+  letter-spacing: 5px;
+  color: #525f79dc;
+  transition: 0.2s ease-in-out;
+}
+
+h1,
+.price,
+.discount {
+  font-family: "Fraunces", serif;
+}
+h1 {
+  font-size: 40px;
+  margin-top: 30px;
+}
+p {
+  margin-top: -5px;
+  line-height: 1.7;
+  color: #525f79;
+  margin-bottom: 25px;
+}
+.price {
+  color: #3f8068;
+  font-size: 30px;
+}
+.discount {
+  color: #525f79;
+  font-family: "Montserrat", sans-serif;
+  margin-left: 15px;
+  text-decoration: line-through;
+}
+button {
+  margin: 0 auto;
+  width: 100%;
+  vertical-align: middle;
+  margin-top: 40px;
+  height: 50px;
+  border-radius: 10px;
+  border: none;
+  background-color: #3f8068;
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+button:hover {
+  background: #2e5c4b;
+  color: lightgreen;
+  scale: 1.05;
+}
+button img {
+  width: 20px;
+  height: 18px;
+  vertical-align: middle;
+  margin-right: 8px;
+  transform: scaleX(-1);
+}
+button:active {
+  background: rgb(93, 209, 89);
+  color: #2e5c4b;
+}
+.tag:hover {
+  cursor: pointer;
+  color: #2c374e;
+}
